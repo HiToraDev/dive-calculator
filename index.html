@@ -48,7 +48,13 @@
                 <section id="dive-list-section" aria-labelledby="dive-list-heading">
                     <h2 id="dive-list-heading">Dive List</h2>
                     <div class="dive-inputs-wrap">
-                        <button type="button" id="clear-dives-btn">Clear</button>
+                        <div class="dive-actions-mobile">
+                            <button type="button" id="clear-dives-btn">Clear</button>
+                            <div id="total-dd-side" aria-labelledby="total-dd-label">
+                                <span id="total-dd-label">Total DD</span>
+                                <span id="total-dd">0.0</span>
+                            </div>
+                        </div>
                         <div id="dive-inputs">
                             <div class="dive-row">
                                 <input type="text" id="dive-1" class="dive-input" aria-label="Dive 1" maxlength="6" />
@@ -74,10 +80,6 @@
                                 <input type="text" id="dive-6" class="dive-input" aria-label="Dive 6" maxlength="6" />
                                 <span class="dive-dd" id="dd-6">--</span>
                             </div>
-                        </div>
-                        <div id="total-dd-side" aria-labelledby="total-dd-label">
-                            <span id="total-dd-label">Total DD</span>
-                            <span id="total-dd">0.0</span>
                         </div>
                     </div>
                     <p id="voluntary-dd-note"></p>
@@ -105,7 +107,7 @@
                     <h4 class="bottom-copy">Copyright © HiTora</h4>
                 </div>
                 <div class="bottom-col">
-                    <a href="https://hitora.dev">
+                    <a href="">
                         <img class="bottom-logo" src="https://u.cubeupload.com/HiTora/HiToraLogoRound.png" alt="HiTora logo">
                     </a>
                 </div>
