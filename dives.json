@@ -1,0 +1,1892 @@
+{
+  "source": "FINA Table of Degrees of Difficulty - Springboard (Effective 1 October 2013)",
+  "positions": {
+    "A": "Straight (STR)",
+    "B": "Pike (PIKE)",
+    "C": "Tuck (TUCK)",
+    "D": "Free (FREE)"
+  },
+  "dives": [
+    {
+      "code": "101",
+      "name": "Forward Dive",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": 1.4,
+          "B": 1.3,
+          "C": 1.2,
+          "D": null
+        },
+        "3m": {
+          "A": 1.6,
+          "B": 1.5,
+          "C": 1.4,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "102",
+      "name": "Forward Somersault",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": 1.6,
+          "B": 1.5,
+          "C": 1.4,
+          "D": null
+        },
+        "3m": {
+          "A": 1.7,
+          "B": 1.6,
+          "C": 1.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "103",
+      "name": "Forward 1½ Somersaults",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": 2.0,
+          "B": 1.7,
+          "C": 1.6,
+          "D": null
+        },
+        "3m": {
+          "A": 1.9,
+          "B": 1.6,
+          "C": 1.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "104",
+      "name": "Forward 2 Somersaults",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": 2.6,
+          "B": 2.3,
+          "C": 2.2,
+          "D": null
+        },
+        "3m": {
+          "A": 2.4,
+          "B": 2.1,
+          "C": 2.0,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "105",
+      "name": "Forward 2½ Somersaults",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 2.6,
+          "C": 2.4,
+          "D": null
+        },
+        "3m": {
+          "A": 2.8,
+          "B": 2.4,
+          "C": 2.2,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "106",
+      "name": "Forward 3 Somersaults",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.2,
+          "C": 2.9,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.8,
+          "C": 2.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "107",
+      "name": "Forward 3½ Somersaults",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.3,
+          "C": 3.0,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.1,
+          "C": 2.8,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "108",
+      "name": "Forward 4 Somersaults",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": 4.0,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.8,
+          "C": 3.4,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "109",
+      "name": "Forward 4½ Somersaults",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": 4.3,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 4.2,
+          "C": 3.8,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "112",
+      "name": "Forward Flying Somersault",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 1.7,
+          "C": 1.6,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 1.8,
+          "C": 1.7,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "113",
+      "name": "Forward Flying 1½ Somersaults",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 1.9,
+          "C": 1.8,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 1.8,
+          "C": 1.7,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "115",
+      "name": "Forward Flying 2½ Somersaults",
+      "group": "Forward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.7,
+          "C": 2.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "201",
+      "name": "Back Dive",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": 1.7,
+          "B": 1.6,
+          "C": 1.5,
+          "D": null
+        },
+        "3m": {
+          "A": 1.9,
+          "B": 1.8,
+          "C": 1.7,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "202",
+      "name": "Back Somersault",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": 1.7,
+          "B": 1.6,
+          "C": 1.5,
+          "D": null
+        },
+        "3m": {
+          "A": 1.8,
+          "B": 1.7,
+          "C": 1.6,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "203",
+      "name": "Back 1½ Somersaults",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": 2.5,
+          "B": 2.3,
+          "C": 2.0,
+          "D": null
+        },
+        "3m": {
+          "A": 2.4,
+          "B": 2.2,
+          "C": 1.9,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "204",
+      "name": "Back 2 Somersaults",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 2.5,
+          "C": 2.2,
+          "D": null
+        },
+        "3m": {
+          "A": 2.5,
+          "B": 2.3,
+          "C": 2.0,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "205",
+      "name": "Back 2½ Somersaults",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.2,
+          "C": 3.0,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.0,
+          "C": 2.8,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "206",
+      "name": "Back 3 Somersaults",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.2,
+          "C": 2.9,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.8,
+          "C": 2.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "207",
+      "name": "Back 3½ Somersaults",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.9,
+          "C": 3.6,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "208",
+      "name": "Back 4 Somersaults",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.7,
+          "C": 3.4,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "209",
+      "name": "Back 4½ Somersaults",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 4.8,
+          "C": 4.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "212",
+      "name": "Back Flying Somersault",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 1.7,
+          "C": 1.6,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 1.8,
+          "C": 1.7,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "213",
+      "name": "Back Flying 1½ Somersaults",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.4,
+          "C": 2.1,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "215",
+      "name": "Back Flying 2½ Somersaults",
+      "group": "Back",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.3,
+          "C": 3.1,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "301",
+      "name": "Reverse Dive",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": 1.8,
+          "B": 1.7,
+          "C": 1.6,
+          "D": null
+        },
+        "3m": {
+          "A": 2.0,
+          "B": 1.9,
+          "C": 1.8,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "302",
+      "name": "Reverse Somersault",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": 1.8,
+          "B": 1.7,
+          "C": 1.6,
+          "D": null
+        },
+        "3m": {
+          "A": 1.9,
+          "B": 1.8,
+          "C": 1.7,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "303",
+      "name": "Reverse 1½ Somersaults",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": 2.7,
+          "B": 2.4,
+          "C": 2.1,
+          "D": null
+        },
+        "3m": {
+          "A": 2.6,
+          "B": 2.3,
+          "C": 2.0,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "304",
+      "name": "Reverse 2 Somersaults",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": 2.9,
+          "B": 2.6,
+          "C": 2.3,
+          "D": null
+        },
+        "3m": {
+          "A": 2.7,
+          "B": 2.4,
+          "C": 2.1,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "305",
+      "name": "Reverse 2½ Somersaults",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.2,
+          "C": 3.0,
+          "D": null
+        },
+        "3m": {
+          "A": 3.4,
+          "B": 3.0,
+          "C": 2.8,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "306",
+      "name": "Reverse 3 Somersaults",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.3,
+          "C": 3.0,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.9,
+          "C": 2.6,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "307",
+      "name": "Reverse 3½ Somersaults",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.8,
+          "C": 3.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "308",
+      "name": "Reverse 4 Somersaults",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.7,
+          "C": 3.4,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "309",
+      "name": "Reverse 4½ Somersaults",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 4.7,
+          "C": 4.4,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "312",
+      "name": "Reverse Flying Somersault",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 1.8,
+          "C": 1.7,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 1.9,
+          "C": 1.8,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "313",
+      "name": "Reverse Flying 1½ Somersaults",
+      "group": "Reverse",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 2.6,
+          "C": 2.3,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.5,
+          "C": 2.2,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "401",
+      "name": "Inward Dive",
+      "group": "Inward",
+      "dd": {
+        "1m": {
+          "A": 1.8,
+          "B": 1.5,
+          "C": 1.4,
+          "D": null
+        },
+        "3m": {
+          "A": 1.7,
+          "B": 1.4,
+          "C": 1.3,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "402",
+      "name": "Inward Somersault",
+      "group": "Inward",
+      "dd": {
+        "1m": {
+          "A": 2.0,
+          "B": 1.7,
+          "C": 1.6,
+          "D": null
+        },
+        "3m": {
+          "A": 1.8,
+          "B": 1.5,
+          "C": 1.4,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "403",
+      "name": "Inward 1½ Somersaults",
+      "group": "Inward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 2.4,
+          "C": 2.2,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.1,
+          "C": 1.9,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "404",
+      "name": "Inward 2 Somersaults",
+      "group": "Inward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.0,
+          "C": 2.8,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.6,
+          "C": 2.4,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "405",
+      "name": "Inward 2½ Somersaults",
+      "group": "Inward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.4,
+          "C": 3.1,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.0,
+          "C": 2.7,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "407",
+      "name": "Inward 3½ Somersaults",
+      "group": "Inward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.7,
+          "C": 3.4,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "409",
+      "name": "Inward 4½ Somersaults",
+      "group": "Inward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 4.6,
+          "C": 4.2,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "412",
+      "name": "Inward Flying Somersault",
+      "group": "Inward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 2.1,
+          "C": 2.0,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 1.9,
+          "C": 1.8,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "413",
+      "name": "Inward Flying 1½ Somersaults",
+      "group": "Inward",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 2.9,
+          "C": 2.7,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.6,
+          "C": 2.4,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5111",
+      "name": "Forward Dive ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": 1.8,
+          "B": 1.7,
+          "C": 1.6,
+          "D": null
+        },
+        "3m": {
+          "A": 2.0,
+          "B": 1.9,
+          "C": 1.8,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5112",
+      "name": "Forward Dive 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": 2.0,
+          "B": 1.9,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": 2.2,
+          "B": 2.1,
+          "C": null,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5121",
+      "name": "Forward Somersault ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.7
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.8
+        }
+      }
+    },
+    {
+      "code": "5122",
+      "name": "Forward Somersault 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.9
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.0
+        }
+      }
+    },
+    {
+      "code": "5124",
+      "name": "Forward Somersault 2 Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.3
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.4
+        }
+      }
+    },
+    {
+      "code": "5126",
+      "name": "Forward Somersault 3 Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.8
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.9
+        }
+      }
+    },
+    {
+      "code": "5131",
+      "name": "Forward 1½ Somersaults ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.0
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.9
+        }
+      }
+    },
+    {
+      "code": "5132",
+      "name": "Forward 1½ Somersaults 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.2
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.1
+        }
+      }
+    },
+    {
+      "code": "5134",
+      "name": "Forward 1½ Somersaults 2 Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.6
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.5
+        }
+      }
+    },
+    {
+      "code": "5136",
+      "name": "Forward 1½ Somersaults 3 Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.1
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.0
+        }
+      }
+    },
+    {
+      "code": "5138",
+      "name": "Forward 1½ Somersaults 4 Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.5
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.4
+        }
+      }
+    },
+    {
+      "code": "5151",
+      "name": "Forward 2½ Somersaults ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.0,
+          "C": 2.8,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.8,
+          "C": 2.6,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5152",
+      "name": "Forward 2½ Somersaults 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.2,
+          "C": 3.0,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.0,
+          "C": 2.8,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5154",
+      "name": "Forward 2½ Somersaults 2 Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.6,
+          "C": 3.4,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.4,
+          "C": 3.2,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5156",
+      "name": "Forward 2½ Somersaults 3 Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.9,
+          "C": 3.7,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5172",
+      "name": "Forward 3½ Somersaults 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.7,
+          "C": 3.4,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5211",
+      "name": "Back Dive ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": 1.8,
+          "B": 1.7,
+          "C": 1.6,
+          "D": null
+        },
+        "3m": {
+          "A": 2.0,
+          "B": 1.9,
+          "C": 1.8,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5212",
+      "name": "Back Dive 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": 2.0,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": 2.2,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5221",
+      "name": "Back Somersault ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.7
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.8
+        }
+      }
+    },
+    {
+      "code": "5222",
+      "name": "Back Somersault 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.9
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.0
+        }
+      }
+    },
+    {
+      "code": "5223",
+      "name": "Back Somersault 1½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.3
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.4
+        }
+      }
+    },
+    {
+      "code": "5225",
+      "name": "Back Somersault 2½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.7
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.8
+        }
+      }
+    },
+    {
+      "code": "5227",
+      "name": "Back Somersault 3½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.2
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.3
+        }
+      }
+    },
+    {
+      "code": "5231",
+      "name": "Back 1½ Somersaults ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.1
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.0
+        }
+      }
+    },
+    {
+      "code": "5233",
+      "name": "Back 1½ Somersaults 1½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.5
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.4
+        }
+      }
+    },
+    {
+      "code": "5235",
+      "name": "Back 1½ Somersaults 2½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.9
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.8
+        }
+      }
+    },
+    {
+      "code": "5237",
+      "name": "Back 1½ Somersaults 3½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.3
+        }
+      }
+    },
+    {
+      "code": "5239",
+      "name": "Back 1½ Somersaults 4½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.7
+        }
+      }
+    },
+    {
+      "code": "5251",
+      "name": "Back 2½ Somersaults ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 2.9,
+          "C": 2.7,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.7,
+          "C": 2.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5253",
+      "name": "Back 2½ Somersaults 1½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.4,
+          "C": 3.2,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5255",
+      "name": "Back 2½ Somersaults 2½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.8,
+          "C": 3.6,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5311",
+      "name": "Reverse Dive ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": 1.9,
+          "B": 1.8,
+          "C": 1.7,
+          "D": null
+        },
+        "3m": {
+          "A": 2.1,
+          "B": 2.0,
+          "C": 1.9,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5312",
+      "name": "Reverse Dive 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": 2.1,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": 2.3,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5321",
+      "name": "Reverse Somersault ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.8
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.9
+        }
+      }
+    },
+    {
+      "code": "5322",
+      "name": "Reverse Somersault 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.0
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.1
+        }
+      }
+    },
+    {
+      "code": "5323",
+      "name": "Reverse Somersault 1½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.4
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.5
+        }
+      }
+    },
+    {
+      "code": "5325",
+      "name": "Reverse Somersault 2½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.8
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.9
+        }
+      }
+    },
+    {
+      "code": "5331",
+      "name": "Reverse 1½ Somersaults ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.2
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.1
+        }
+      }
+    },
+    {
+      "code": "5333",
+      "name": "Reverse 1½ Somersaults 1½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.6
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.5
+        }
+      }
+    },
+    {
+      "code": "5335",
+      "name": "Reverse 1½ Somersaults 2½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.0
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.9
+        }
+      }
+    },
+    {
+      "code": "5337",
+      "name": "Reverse 1½ Somersaults 3½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.6
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.5
+        }
+      }
+    },
+    {
+      "code": "5339",
+      "name": "Reverse 1½ Somersaults 4½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.8
+        }
+      }
+    },
+    {
+      "code": "5351",
+      "name": "Reverse 2½ Somersaults ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 2.9,
+          "C": 2.7,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 2.7,
+          "C": 2.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5353",
+      "name": "Reverse 2½ Somersaults 1½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.5,
+          "C": 3.3,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.3,
+          "C": 3.1,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5355",
+      "name": "Reverse 2½ Somersaults 2½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": 3.9,
+          "C": 3.7,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.7,
+          "C": 3.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5371",
+      "name": "Reverse 3½ Somersaults ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": 3.4,
+          "C": 3.1,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5373",
+      "name": "Reverse 3½ Somersaults 1½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": 3.7,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5375",
+      "name": "Reverse 3½ Somersaults 2½ Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": 4.1,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5411",
+      "name": "Inward Dive ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": 2.0,
+          "B": 1.7,
+          "C": 1.6,
+          "D": null
+        },
+        "3m": {
+          "A": 1.9,
+          "B": 1.6,
+          "C": 1.5,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5412",
+      "name": "Inward Dive 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": 2.2,
+          "B": 1.9,
+          "C": 1.8,
+          "D": null
+        },
+        "3m": {
+          "A": 2.1,
+          "B": 1.8,
+          "C": 1.7,
+          "D": null
+        }
+      }
+    },
+    {
+      "code": "5421",
+      "name": "Inward Somersault ½ Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.9
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.7
+        }
+      }
+    },
+    {
+      "code": "5422",
+      "name": "Inward Somersault 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.1
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 1.9
+        }
+      }
+    },
+    {
+      "code": "5432",
+      "name": "Inward 1½ Somersaults 1 Twist",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.7
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.4
+        }
+      }
+    },
+    {
+      "code": "5434",
+      "name": "Inward 1½ Somersaults 2 Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.1
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 2.8
+        }
+      }
+    },
+    {
+      "code": "5436",
+      "name": "Inward 1½ Somersaults 3 Twists",
+      "group": "Twisting",
+      "dd": {
+        "1m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": null
+        },
+        "3m": {
+          "A": null,
+          "B": null,
+          "C": null,
+          "D": 3.5
+        }
+      }
+    }
+  ]
+}
