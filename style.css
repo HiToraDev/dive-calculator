@@ -53,7 +53,8 @@ body {
   font-size: 1rem;
   font-weight: 200;
   margin: 0;
-}.bottom-label {
+}
+.bottom-label {
   color: #ffffff;
 }
 .bottom-logo {
@@ -214,6 +215,16 @@ body {
 }
 .dive-inputs-wrap #dive-inputs {
   margin: 0;
+  order: 2;
+}
+.dive-actions-mobile {
+  display: contents;
+}
+#clear-dives-btn {
+  order: 1;
+}
+#total-dd-side {
+  order: 3;
 }
 .dive-row {
   align-items: center;
@@ -503,6 +514,17 @@ button:active {
     gap: 0.75rem;
     margin: 0.75rem auto 0.45rem;
   }
+  .dive-actions-mobile {
+    align-items: center;
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    order: 2;
+    width: 100%;
+  }
+  .dive-inputs-wrap #dive-inputs {
+    order: 1;
+  }
   #dive-inputs {
     flex-wrap: nowrap;
     gap: 0.45rem;
@@ -527,13 +549,15 @@ button:active {
   }
   #clear-dives-btn {
     font-size: 0.82rem;
-    height: 42px;
+    height: 52px;
+    order: 0;
     padding: 0 0.95rem;
     width: auto;
   }
   #total-dd-side {
     height: 52px;
     min-width: 120px;
+    order: 0;
     padding: 0 1.1rem;
   }
   #total-dd {
